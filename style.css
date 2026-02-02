@@ -1,0 +1,959 @@
+.fresh-fruits-exporter {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.6;
+    color: var(--text_color, #1a1a1a);
+    background: var(--background_color, #ffffff);
+}
+
+.produce-export-template * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.produce-export-template .wrapper {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.produce-export-template .hero-banner {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #0f1f3c 0%, #1a3a52 50%, #0d2a40 100%);
+    border-bottom: 4px solid #4ade80;
+    overflow: hidden;
+}
+
+.produce-export-template .hero-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(74, 222, 128, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.produce-export-template .hero-image-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 100%;
+}
+
+.produce-export-template .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.produce-export-template .hero-content-area {
+    position: relative;
+    z-index: 2;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 60px 24px;
+    width: 100%;
+}
+
+.produce-export-template .hero-text-block {
+    max-width: 580px;
+}
+
+.produce-export-template .company-badge {
+    display: inline-block;
+    padding: 10px 24px;
+    background: linear-gradient(135deg, rgba(74, 222, 128, 0.2) 0%, rgba(34, 197, 94, 0.1) 100%);
+    border: 1.5px solid #4ade80;
+    color: #4ade80;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 24px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    position: relative;
+}
+
+.produce-export-template .main-headline {
+    font-size: 3.6rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 24px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.produce-export-template .hero-description {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 32px;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.produce-export-template .feature-markers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.produce-export-template .marker-item {
+    padding: 30px 20px;
+    background: rgba(74, 222, 128, 0.15);
+    border: 1.5px solid #4ade80;
+    color: #4ade80;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.produce-export-template .marker-item:hover {
+    background: rgba(74, 222, 128, 0.25);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(74, 222, 128, 0.2);
+}
+
+.produce-export-template .capacity-numbers {
+    background: linear-gradient(135deg, #1a2a4a 0%, #0f1f3c 50%, #081629 100%);
+    padding: 80px 0;
+    border-top: 4px solid #4ade80;
+    border-bottom: 4px solid #4ade80;
+    position: relative;
+}
+
+.produce-export-template .capacity-numbers::after {
+    content: '';
+    position: absolute;
+    bottom: -40%;
+    left: -5%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(74, 222, 128, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.produce-export-template .numbers-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(150px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.produce-export-template .number-block {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(74, 222, 128, 0.2);
+    transition: all 0.4s ease;
+}
+
+.produce-export-template .number-block:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(74, 222, 128, 0.4);
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(74, 222, 128, 0.15);
+}
+
+.produce-export-template .number-value {
+    font-size: 2.6rem;
+    font-weight: 900;
+    color: #4ade80;
+    margin-bottom: 8px;
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+.produce-export-template .number-label {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.75);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.produce-export-template .company-overview {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f8f9f7 0%, #f0f4f1 100%);
+    position: relative;
+}
+
+.produce-export-template .overview-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.produce-export-template .overview-images {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 16px;
+}
+
+.produce-export-template .primary-image {
+    height: 420px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease;
+}
+
+.produce-export-template .primary-image:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.25);
+}
+
+.produce-export-template .primary-image img,
+.produce-export-template .secondary-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.produce-export-template .secondary-image {
+    height: 420px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease;
+}
+
+.produce-export-template .secondary-image:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.25);
+}
+
+.produce-export-template .section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #4ade80;
+    margin-bottom: 16px;
+    padding: 6px 14px;
+    background: rgba(74, 222, 128, 0.1);
+    border-radius: 20px;
+}
+
+.produce-export-template .section-heading {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #0f1f3c;
+    margin-bottom: 24px;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+}
+
+.produce-export-template .text-content p {
+    font-size: 1.05rem;
+    color: var(--about_text_color, #4a4a4a);
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.produce-export-template .capability-list {
+    list-style: none;
+    margin-top: 28px;
+}
+
+.produce-export-template .capability-list li {
+    padding-left: 28px;
+    position: relative;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: var(--about_text_color, #4a4a4a);
+}
+
+.produce-export-template .capability-list li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.produce-export-template .services-grid-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0f1f3c 0%, #1a3a52 50%, #0d2a40 100%);
+    border-top: 4px solid #4ade80;
+    position: relative;
+    overflow: hidden;
+}
+
+.produce-export-template .services-grid-section::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    right: -5%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(74, 222, 128, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.produce-export-template .section-intro {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 56px;
+    position: relative;
+    z-index: 2;
+}
+
+.produce-export-template .services-grid-section .section-tag,
+.produce-export-template .services-grid-section .section-heading,
+.produce-export-template .services-grid-section .section-lead {
+    color: white;
+}
+
+.produce-export-template .section-lead {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.produce-export-template .company-overview .section-lead,
+.produce-export-template .products-catalog .section-lead,
+.produce-export-template .facility-gallery .section-lead,
+.produce-export-template .certifications-display .section-lead,
+.produce-export-template .contact-details .section-lead {
+    color: #4a4a4a;
+}
+
+.produce-export-template .services-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.produce-export-template .service-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 36px 28px;
+    border: 1px solid rgba(74, 222, 128, 0.2);
+    border-radius: 12px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.produce-export-template .service-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #4ade80, #22c55e);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.produce-export-template .service-box:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(74, 222, 128, 0.5);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(74, 222, 128, 0.1);
+}
+
+.produce-export-template .service-box:hover::before {
+    opacity: 1;
+}
+
+.produce-export-template .service-box h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 12px;
+    letter-spacing: -0.3px;
+}
+
+.produce-export-template .service-box p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.produce-export-template .products-catalog {
+    padding: 100px 0;
+    background: white;
+}
+
+.produce-export-template .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.produce-export-template .expnx-product-card {
+    background: white;
+    overflow: hidden;
+    border: 1.5px solid #e5e7e3;
+    transition: all 0.4s;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.produce-export-template .expnx-product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(74, 222, 128, 0.15);
+    border-color: #4ade80;
+}
+
+.produce-export-template .expnx-product-media {
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: white;
+}
+
+.produce-export-template .expnx-product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.produce-export-template .expnx-product-card:hover .expnx-product-image {
+    transform: scale(1.06);
+}
+
+.produce-export-template .expnx-product-content {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.produce-export-template .expnx-product-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--products_title_color, #1a1a1a);
+    line-height: 1.4;
+    min-height: 42px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.produce-export-template .expnx-product-description {
+    font-size: 13px;
+    color: var(--products_text_color, #6a6a6a);
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.produce-export-template .expnx-product-price-row {
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.produce-export-template .expnx-product-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4ade80;
+    margin-bottom: 4px;
+}
+
+.produce-export-template .expnx-product-moq {
+    font-size: 12px;
+    color: var(--products_text_color, #6a6a6a);
+}
+
+.produce-export-template .expnx-product-supplier {
+    font-size: 12px;
+    color: var(--products_text_color, #6a6a6a);
+    text-decoration: none;
+    display: block;
+    margin-top: 4px;
+}
+
+.produce-export-template .expnx-product-supplier:hover {
+    color: var(--primary_color, #2d7a3e);
+}
+
+.produce-export-template .expnx-supplier-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--products_card_border, #e5e7e3);
+    font-size: 11px;
+}
+
+.produce-export-template .expnx-country-flag,
+.produce-export-template .expnx-verified-badge,
+.produce-export-template .expnx-years-badge,
+.produce-export-template .expnx-rating-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.produce-export-template .expnx-verified-badge {
+    color: var(--accent_color, #2d7a3e);
+    font-weight: 600;
+}
+
+.produce-export-template .expnx-product-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.produce-export-template .expnx-btn {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-decoration: none;
+    border: none;
+}
+
+.produce-export-template .expnx-btn-outline {
+    background: transparent;
+    color: var(--primary_color, #2d7a3e);
+    border: 1px solid var(--primary_color, #2d7a3e);
+}
+
+.produce-export-template .expnx-btn-outline:hover {
+    background: var(--primary_color, #2d7a3e);
+    color: white;
+}
+
+.produce-export-template .expnx-btn-primary {
+    background: var(--primary_color, #2d7a3e);
+    color: white;
+    border: 1px solid var(--primary_color, #2d7a3e);
+}
+
+.produce-export-template .expnx-btn-primary:hover {
+    background: var(--secondary_color, #235a2f);
+}
+
+.produce-export-template .expnx-btn-icon {
+    width: 14px;
+    height: 14px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+}
+
+.produce-export-template .expnx-star-icon {
+    width: 11px;
+    height: 11px;
+    fill: var(--accent_color, #2d7a3e);
+}
+
+.produce-export-template .loading-text,
+.produce-export-template .empty-message {
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--products_text_color, #6a6a6a);
+    font-size: 15px;
+    grid-column: 1 / -1;
+}
+
+.produce-export-template .facility-gallery {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f8f9f7 0%, #f0f4f1 100%);
+}
+
+.produce-export-template .gallery-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.produce-export-template .gallery-item {
+    height: 280px;
+    overflow: hidden;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+}
+
+.produce-export-template .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.produce-export-template .gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(74, 222, 128, 0.15);
+}
+
+.produce-export-template .gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.produce-export-template .certifications-display {
+    padding: 100px 0;
+    background: white;
+}
+
+.produce-export-template .certs-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.produce-export-template .cert-card {
+    background: linear-gradient(135deg, #f8f9f7 0%, #f0f4f1 100%);
+    padding: 36px 24px;
+    text-align: center;
+    border: 1.5px solid #4ade80;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+}
+
+.produce-export-template .cert-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(74, 222, 128, 0.15);
+    background: linear-gradient(135deg, #fafbf9 0%, #f2f6f4 100%);
+}
+
+.produce-export-template .cert-mark {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4ade80;
+    background: rgba(74, 222, 128, 0.1);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.produce-export-template .cert-card:hover .cert-mark {
+    background: rgba(74, 222, 128, 0.15);
+    transform: scale(1.05);
+}
+
+.produce-export-template .cert-card h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--certifications_heading_color, #1a1a1a);
+    margin-bottom: 8px;
+}
+
+.produce-export-template .cert-card p {
+    font-size: 13px;
+    color: var(--certifications_text_color, #6a6a6a);
+    line-height: 1.5;
+}
+
+.produce-export-template .contact-details {
+    padding: 100px 0 120px;
+    background: linear-gradient(135deg, #0f1f3c 0%, #1a3a52 50%, #0d2a40 100%);
+    border-top: 4px solid #4ade80;
+}
+
+.produce-export-template .contact-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+}
+
+.produce-export-template .contact-intro {
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.7;
+    margin-bottom: 36px;
+}
+
+.produce-export-template .contact-details .section-tag,
+.produce-export-template .contact-details .section-heading {
+    color: white;
+}
+
+.produce-export-template .info-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.produce-export-template .info-item {
+    display: flex;
+    gap: 18px;
+}
+
+.produce-export-template .info-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(74, 222, 128, 0.15);
+    color: #4ade80;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 8px;
+    border: 1.5px solid rgba(74, 222, 128, 0.3);
+    transition: all 0.3s ease;
+}
+
+.produce-export-template .info-item:hover .info-icon {
+    background: rgba(74, 222, 128, 0.25);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(74, 222, 128, 0.15);
+}
+
+.produce-export-template .info-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #4ade80;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.produce-export-template .info-value {
+    font-size: 15px;
+    color: white;
+    font-weight: 500;
+}
+
+.produce-export-template .contact-visual {
+    background: linear-gradient(135deg, rgba(74, 222, 128, 0.1) 0%, rgba(34, 197, 94, 0.05) 100%);
+    border: 1.5px solid rgba(74, 222, 128, 0.3);
+    backdrop-filter: blur(10px);
+    padding: 48px 40px;
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+}
+
+.produce-export-template .contact-visual:hover {
+    background: linear-gradient(135deg, rgba(74, 222, 128, 0.15) 0%, rgba(34, 197, 94, 0.1) 100%);
+    border-color: rgba(74, 222, 128, 0.5);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(74, 222, 128, 0.1);
+}
+
+.produce-export-template .visual-content h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 14px;
+    line-height: 1.3;
+}
+
+.produce-export-template .visual-content p {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+    .produce-export-template .wrapper {
+        padding: 0 20px;
+    }
+
+    .produce-export-template .hero-image-container {
+        width: 50%;
+    }
+
+    .produce-export-template .main-headline {
+        font-size: 2.6rem;
+    }
+
+    .produce-export-template .section-heading {
+        font-size: 2rem;
+    }
+
+    .produce-export-template .overview-grid,
+    .produce-export-template .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .produce-export-template .services-layout {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .produce-export-template .certs-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .produce-export-template .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .produce-export-template .wrapper {
+        padding: 0 16px;
+    }
+
+    .produce-export-template .hero-banner {
+        min-height: auto;
+        padding: 0;
+    }
+
+    .produce-export-template .hero-image-container {
+        position: relative;
+        width: 100%;
+        height: 250px;
+    }
+
+    .produce-export-template .hero-content-area {
+        padding: 40px 16px;
+    }
+
+    .produce-export-template .main-headline {
+        font-size: 2rem;
+    }
+
+    .produce-export-template .hero-description {
+        font-size: 1rem;
+    }
+
+    .produce-export-template .marker-item {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+    .produce-export-template .capacity-numbers {
+        padding: 40px 0;
+    }
+
+    .produce-export-template .numbers-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .produce-export-template .number-value {
+        font-size: 2.2rem;
+    }
+
+    .produce-export-template .company-overview,
+    .produce-export-template .services-grid-section,
+    .produce-export-template .products-catalog,
+    .produce-export-template .facility-gallery,
+    .produce-export-template .certifications-display,
+    .produce-export-template .contact-details {
+        padding: 60px 0;
+    }
+
+    .produce-export-template .section-heading {
+        font-size: 1.8rem;
+    }
+
+    .produce-export-template .text-content p,
+    .produce-export-template .section-lead,
+    .produce-export-template .contact-intro {
+        font-size: 0.95rem;
+    }
+
+    .produce-export-template .overview-images {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .produce-export-template .primary-image,
+    .produce-export-template .secondary-image {
+        height: 280px;
+    }
+
+    .produce-export-template .services-layout,
+    .produce-export-template .gallery-layout,
+    .produce-export-template .certs-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .produce-export-template .service-box {
+        padding: 24px 18px;
+    }
+
+    .produce-export-template .gallery-item {
+        height: 240px;
+    }
+
+    .produce-export-template .cert-card {
+        padding: 28px 20px;
+    }
+
+    .produce-export-template .contact-visual {
+        padding: 32px 24px;
+    }
+
+    .produce-export-template .visual-content h3 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .produce-export-template .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .produce-export-template .expnx-product-content {
+        padding: 16px;
+    }
+
+    .produce-export-template .expnx-btn {
+        font-size: 11px;
+        padding: 9px 12px;
+    }
+
+    .produce-export-template .numbers-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .produce-export-template .number-block {
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .produce-export-template .number-block:last-child {
+        border-bottom: none;
+    }
+}

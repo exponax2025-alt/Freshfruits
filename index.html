@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{company_name}} - Fresh & Frozen Produce Export</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="produce-export-template">
+
+        
+
+        <section class="hero-banner">
+
+            <div class="hero-image-container">
+
+                <img src="{{hero_image_url}}" alt="Facility" class="hero-image">
+
+            </div>
+
+            <div class="hero-content-area">
+
+                <div class="hero-text-block">
+
+                    <div class="company-badge">{{hero_badge}}</div>
+
+                    <h1 class="main-headline">{{hero_heading}}</h1>
+
+                    <p class="hero-description">{{hero_description}}</p>
+
+                    <div class="feature-markers">
+
+                        <span class="marker-item">{{feature_1}}</span>
+
+                        <span class="marker-item">{{feature_2}}</span>
+
+                        <span class="marker-item">{{feature_3}}</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="capacity-numbers">
+
+            <div class="wrapper">
+
+                <div class="numbers-row">
+
+                    <div class="number-block">
+
+                        <div class="number-value">{{stat_1_value}}</div>
+
+                        <div class="number-label">{{stat_1_label}}</div>
+
+                    </div>
+
+                    <div class="number-block">
+
+                        <div class="number-value">{{stat_2_value}}</div>
+
+                        <div class="number-label">{{stat_2_label}}</div>
+
+                    </div>
+
+                    <div class="number-block">
+
+                        <div class="number-value">{{stat_3_value}}</div>
+
+                        <div class="number-label">{{stat_3_label}}</div>
+
+                    </div>
+
+                    <div class="number-block">
+
+                        <div class="number-value">{{stat_4_value}}</div>
+
+                        <div class="number-label">{{stat_4_label}}</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="company-overview">
+
+            <div class="wrapper">
+
+                <div class="overview-grid">
+
+                    <div class="overview-images">
+
+                        <div class="primary-image">
+
+                            <img src="{{about_image_1_url}}" alt="Facility">
+
+                        </div>
+
+                        <div class="secondary-image">
+
+                            <img src="{{about_image_2_url}}" alt="Operations">
+
+                        </div>
+
+                    </div>
+
+                    <div class="overview-content">
+
+                        <span class="section-tag">{{about_tag}}</span>
+
+                        <h2 class="section-heading">{{about_heading}}</h2>
+
+                        <div class="text-content">
+
+                            <p>{{about_paragraph_1}}</p>
+
+                            <p>{{about_paragraph_2}}</p>
+
+                        </div>
+
+                        <ul class="capability-list">
+
+                            <li>{{highlight_1}}</li>
+
+                            <li>{{highlight_2}}</li>
+
+                            <li>{{highlight_3}}</li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="services-grid-section">
+
+            <div class="wrapper">
+
+                <div class="section-intro">
+
+                    <span class="section-tag">{{services_tag}}</span>
+
+                    <h2 class="section-heading">{{services_heading}}</h2>
+
+                    <p class="section-lead">{{services_description}}</p>
+
+                </div>
+
+                <div class="services-layout">
+
+                    <div class="service-box">
+
+                        <h3>{{service_1_title}}</h3>
+
+                        <p>{{service_1_description}}</p>
+
+                    </div>
+
+                    <div class="service-box">
+
+                        <h3>{{service_2_title}}</h3>
+
+                        <p>{{service_2_description}}</p>
+
+                    </div>
+
+                    <div class="service-box">
+
+                        <h3>{{service_3_title}}</h3>
+
+                        <p>{{service_3_description}}</p>
+
+                    </div>
+
+                    <div class="service-box">
+
+                        <h3>{{service_4_title}}</h3>
+
+                        <p>{{service_4_description}}</p>
+
+                    </div>
+
+                    <div class="service-box">
+
+                        <h3>{{service_5_title}}</h3>
+
+                        <p>{{service_5_description}}</p>
+
+                    </div>
+
+                    <div class="service-box">
+
+                        <h3>{{service_6_title}}</h3>
+
+                        <p>{{service_6_description}}</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="products-catalog">
+
+            <div class="wrapper">
+
+                <div class="section-intro">
+
+                    <span class="section-tag">{{products_tag}}</span>
+
+                    <h2 class="section-heading">{{products_heading}}</h2>
+
+                    <p class="section-lead">{{products_description}}</p>
+
+                </div>
+
+                <div id="products-container" class="products-grid">
+
+                    <div id="products-loading" class="loading-text">Loading products...</div>
+
+                </div>
+
+                <div id="no-products-message" class="empty-message" style="display:none;">
+
+                    No products available at this time.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="facility-gallery">
+
+            <div class="wrapper">
+
+                <div class="section-intro">
+
+                    <span class="section-tag">{{gallery_tag}}</span>
+
+                    <h2 class="section-heading">{{gallery_heading}}</h2>
+
+                    <p class="section-lead">{{gallery_description}}</p>
+
+                </div>
+
+                <div class="gallery-layout" id="gallery-container">
+
+                    <!-- Images rendered by JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="certifications-display">
+
+            <div class="wrapper">
+
+                <div class="section-intro">
+
+                    <span class="section-tag">QUALITY STANDARDS</span>
+
+                    <h2 class="section-heading">Certifications & Compliance</h2>
+
+                </div>
+
+                <div class="certs-row">
+
+                    <div class="cert-card">
+
+                        <div class="cert-mark">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+
+                            </svg>
+
+                        </div>
+
+                        <h4>HACCP Certified</h4>
+
+                        <p>Hazard Analysis Critical Control Points</p>
+
+                    </div>
+
+                    <div class="cert-card">
+
+                        <div class="cert-mark">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+
+                            </svg>
+
+                        </div>
+
+                        <h4>ISO 22000</h4>
+
+                        <p>Food Safety Management</p>
+
+                    </div>
+
+                    <div class="cert-card">
+
+                        <div class="cert-mark">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+
+                                <circle cx="12" cy="12" r="10"></circle>
+
+                                <path d="M12 6v6l4 2"></path>
+
+                            </svg>
+
+                        </div>
+
+                        <h4>Global GAP</h4>
+
+                        <p>Good Agricultural Practices</p>
+
+                    </div>
+
+                    <div class="cert-card">
+
+                        <div class="cert-mark">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+
+                            </svg>
+
+                        </div>
+
+                        <h4>Organic Certified</h4>
+
+                        <p>USDA & EU Organic Standards</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="contact-details">
+
+            <div class="wrapper">
+
+                <div class="contact-layout">
+
+                    <div class="contact-info">
+
+                        <span class="section-tag">{{contact_tag}}</span>
+
+                        <h2 class="section-heading">{{contact_heading}}</h2>
+
+                        <p class="contact-intro">{{contact_description}}</p>
+
+                        <div class="info-rows">
+
+                            <div class="info-item">
+
+                                <div class="info-icon">
+
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+
+                                        <circle cx="12" cy="10" r="3"></circle>
+
+                                    </svg>
+
+                                </div>
+
+                                <div class="info-text">
+
+                                    <div class="info-title">Location</div>
+
+                                    <div class="info-value">{{address}}</div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="info-item">
+
+                                <div class="info-icon">
+
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                                        <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+
+                                        <polyline points="3,8 12,13 21,8"></polyline>
+
+                                    </svg>
+
+                                </div>
+
+                                <div class="info-text">
+
+                                    <div class="info-title">Email</div>
+
+                                    <div class="info-value">{{email}}</div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="info-item">
+
+                                <div class="info-icon">
+
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                                        <circle cx="12" cy="12" r="10"></circle>
+
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+
+                                    </svg>
+
+                                </div>
+
+                                <div class="info-text">
+
+                                    <div class="info-title">Operating Hours</div>
+
+                                    <div class="info-value">{{business_hours}}</div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-visual">
+
+                        <div class="visual-content">
+
+                            <h3>{{cta_heading}}</h3>
+
+                            <p>{{cta_text}}</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    </div>
+
+
+
+    <div id="vendor-identifier" style="display:none;">{{vendor_id}}</div>
+<script src="main.js" defer></script>
+</body>
+
+</html>
+
